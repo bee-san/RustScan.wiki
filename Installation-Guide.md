@@ -19,7 +19,7 @@ Docker is the recommended way of installing RustScan. This is because:
 - The Docker image uses the latest build from Cargo, our main source-of-truth package. This means that you will always be using the latest version.
 - No need to install Rust, Cargo, or Nmap.
 
-To install Docker, [follow their guide]().
+To install Docker, [follow their guide](https://docs.docker.com/engine/install/).
 
 **Once Docker is installed, you can either build your own image using the `Dockerfile` (alpine) provided in the repo, or alternatively, use the published Docker image like below (most convenient)**
 
