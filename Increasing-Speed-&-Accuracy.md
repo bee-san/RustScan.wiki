@@ -13,7 +13,7 @@ To increase accuracy, the easiest way is to increase the timeout. The default is
 Decreasing accuracy gives some speed bonus, but my testing found that batch size dramatically changed the speed whereas timeout did, but not so much.
 
 # False Positives
-Some people claim, without trying, that RustScan has false positives. This is, quite literally, impossible. 
+Some people claim, without proof, that RustScan has false positives. This is, quite literally, impossible. 
 
 RustScan uses a full TCP 3-way handshake connection via the built-in Rust sockets module.
 
