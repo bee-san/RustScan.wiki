@@ -38,10 +38,11 @@ We strongly recommend using the `2.1.1` tag, as this is the latest major - stabl
 Simply run this command against the IP you want to target:
 
 ```bash
-docker run -it --rm --name rustscan rustscan/rustscan:2.1.1 <rustscan arguments here> <ip address to scan>
+docker run -it --rm --name rustscan rustscan/rustscan:2.1.1 <rustscan arguments here>
 ```
 
-Note: this will scan the Docker's localhost, not your own.
+Note: this will scan the Docker's localhost, not your own (unless using the
+[_Host network driver_](https://docs.docker.com/engine/network/drivers/host/)).
 
 Once done, you will no longer need to re-download the image (except when RustScan updates) and can use RustScan like a normal application.
 
@@ -54,7 +55,7 @@ alias rustscan='docker run -it --rm --name rustscan rustscan/rustscan:2.1.1'
 Then we can scan:
 
 ```bash
-rustscan 192.168.1.0/24 -t 500 -b 1500 -- -A
+rustscan --addresses 192.168.1.0/24 -t 500 -b 1500 -- -A
 ```
 
 #### To build your own image:
