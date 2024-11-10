@@ -4,10 +4,12 @@ We use the module `tui.rs` as our terminal user interface. Here's some things yo
 * `output!` is for outputting information, such as the Nmap command to be run.
 * `warning!` is for explicit warnings. Ideally, you'd want to Panic! But if it isn't such a big deal and the program can still run, use a warning! instead.
 
-All of these macros work seamlessly with quiet mode too. Simply pass in quiet mode as the second argument like so:
+All of these macros work seamlessly with "greppable" and "accessible" mode too. Simply pass in greppable/accessible mode as arguments like so:
+
 ```
-detail!("this is a detail", opts.quiet)
+detail!("this is a detail", opts.greppable, opts.accessible)
 ```
+
 # Git Tips
 We try to make as few commits as possible per pull request. [See this StackOverflow post for how to squash multiple commits into one commit](https://stackoverflow.com/questions/5189560/squash-my-last-x-commits-together-using-git).
 

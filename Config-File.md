@@ -20,7 +20,7 @@ and accepts the following fields:
 - `scan_order`
 - `command`
 - `accessible`
-- `quiet`
+- `greppable`
 - `batch-size`
 - `timeout`
 - `ulimit`
