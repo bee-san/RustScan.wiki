@@ -11,8 +11,7 @@ This binary accepts a configuration file that is read from the home directory of
 
 ## Options
 
-It follows the TOML format
-and accepts the following fields:
+It follows the TOML format and accepts the following fields:
 
 - `addresses`
 - `ports`
@@ -30,7 +29,7 @@ and accepts the following fields:
 ```toml
 addresses = ["127.0.0.1", "192.168.0.0/30", "www.google.com"]
 command = ["-A"]
-ports = [80, 443, 8080]
+ports = {80 = 1, 443 = 1, 8080 = 1}
 range = { start = 1, end = 10 }
 greppable = false
 accessible = true
