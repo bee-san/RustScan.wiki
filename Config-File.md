@@ -23,6 +23,8 @@ It follows the TOML format and accepts the following fields:
 - `batch-size`
 - `timeout`
 - `ulimit`
+- `scripts`: `"default"`, `"none"` or `"custom"`
+- `scripts_config`, `scripts_parallel`, `scripts_timeout`, `scripts_output` and `host_group`: see the [scripting guide](https://github.com/bee-san/RustScan/blob/master/docs/scripting.md)
 
 ### Format example
 
